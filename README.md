@@ -1,2 +1,2 @@
 # sloar-system-
-using vibe coading of the languages of html and css 
+generated a aesthetic solar system using html and css 
